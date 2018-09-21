@@ -22,5 +22,9 @@
 
 **Solution Architect** -> AWS Infrastructure / Compute / Storage / Databases / Migration/ Network & content delivery / Management tools / analytics / security & identity complaince / application integration / desktop & app streaming
 
-**IAM **-> Users / Groups / Roles / Policies
+**IAM **-> Users / Groups / Roles / Policies 
+***
+
 **S3** -> Object based storage. 0-5TB. unlimited storage. files stored in buckets. s3 names are universal. read after write consistency of puts of new objects. eventual consistency for overwrite puts / deletes.
+S3 Standard / S3 IA / S3 One zone / Glacier(Expedited / standard / bulk)
+***
