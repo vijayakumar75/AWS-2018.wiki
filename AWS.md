@@ -22,3 +22,4 @@ AWS Exam preparation
 
 Solution Architect -> AWS Infrastructure / Compute / Storage / Databases / Migration/ Network & content delivery / Management tools / analytics / security & identity complaince / application integration / desktop & app streaming
 
+IAM -> users / groups / roles / policies
