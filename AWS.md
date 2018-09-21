@@ -11,3 +11,8 @@ AWS Exam preparation
 10. media services -> elastic transcoder / mediaconvert / medialive / mediapackage / mediastore / mediatailor
 11. machine learning -> sagemaker / comprehend / deeplens / lex / machine learning / polly / Rekognition / Amazon translate
 12.Analytics -> Athena / EMR / cloudsearch / elasticsearch service / kinesis / kinesis video streams / quicksight / data pipeline / glue 
+13. Security&Identity complaince - IAM / Cognito / Guartduty / Inspector / Macie / Certificate Manager / CloudHSM / Directory Service / WAF / Shield / Artifact
+14. Mobile services - Mobile hub / Pinpoint / AWS Appsync / Device Farm / Mobile Analytics 
+15. AR & VR - Sumerian
+16. Application Integration - Step Function / Amazon MQ / SNS / SQS / SWF
+17. Customer engagement - connect  / simple email service
