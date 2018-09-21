@@ -16,3 +16,8 @@ AWS Exam preparation
 15. AR & VR - Sumerian
 16. Application Integration - Step Function / Amazon MQ / SNS / SQS / SWF
 17. Customer engagement - connect  / simple email service
+18. Business productivity - alexa for business / chime / work docs / workmail
+19. internet of things - IOT / IOT Device management / greengrass 
+20 game development - gamelift
+
+Solution Architect -> 
