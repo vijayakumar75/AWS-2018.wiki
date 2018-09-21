@@ -20,4 +20,5 @@ AWS Exam preparation
 19. internet of things - IOT / IOT Device management / greengrass 
 20 game development - gamelift
 
-Solution Architect -> 
+Solution Architect -> AWS Infrastructure / Compute / Storage / Databases / Migration/ Network & content delivery / Management tools / analytics / security & identity complaince / application integration / desktop & app streaming
+
