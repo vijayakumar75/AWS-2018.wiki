@@ -30,5 +30,12 @@ S3 Standard / S3 IA / S3 One zone / Glacier(Expedited / standard / bulk)
 ***
 **Elastic Block Store**
 Two types of block store device
-1. EBS (root volume or data volume) a. persistent b. network attached virtual drives. EBS backed means root or boot volume. At any time EBS volume can be attached to single instance. EBS Volume / EC2 instance must be in same AZ.
-2. Instance Store Ephemeral store / 10gb per device
+1. EBS (root volume or data volume) a. persistent b. network attached virtual drives. 
+* EBS backed means root or boot volume. At any time EBS volume can be attached to single instance. 
+* EBS Volume / EC2 instance must be in same AZ.
+* EBS Snapshot -> point in time image/copy  
+* per acount 5000 EBS volumes can be created
+* per account 10000 snapshots can be created 
+* EBS Snapshots are stored in s3 we can access only through EC2 API's. 
+* snapshot are region specific
+2. Instance Store Ephemeral store / 10GB per device
