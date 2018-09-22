@@ -28,3 +28,7 @@
 **S3** -> Object based storage. 0-5TB. unlimited storage. files stored in buckets. s3 names are universal. read after write consistency of puts of new objects. eventual consistency for overwrite puts / deletes.
 S3 Standard / S3 IA / S3 One zone / Glacier(Expedited / standard / bulk)
 ***
+**Elastic Block Store**
+Two types of block store device
+1. EBS (root volume or data volume) a. persistent b. network attached virtual drives
+2. Instance Store 
